@@ -1,0 +1,498 @@
+/* Style global pour TERANGA FOOD */
+:root {
+  --color-primary: #D97706;
+  --color-secondary: #7C2D12;
+  --color-accent: #FBBF24;
+  --color-bg: #FFF7ED;
+  --color-carte: #FFFFFF;
+  --text-main: #1C1917;
+  --text-secondary: #78716C;
+  --radius: 24px;
+  --shadow: 0 18px 45px rgba(28, 25, 23, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.en-tete-site {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.5rem 2rem;
+  background: rgba(217, 119, 6, 0.08);
+  border-bottom: 1px solid rgba(124, 45, 18, 0.12);
+}
+
+.marque {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.logo-cercle {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  display: grid;
+  place-items: center;
+  color: var(--color-bg);
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.marque h1,
+.marque p {
+  margin: 0;
+}
+
+.marque h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.3rem;
+}
+
+.marque p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.nav-principale {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-principale a {
+  color: var(--text-main);
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.nav-principale a:hover,
+.nav-principale a.actif {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.contenu-page,
+.banniere,
+.section-introduction,
+.plats-populaires,
+.section-formulaire-reservation,
+.grille-valeurs,
+.section-equipe,
+.section-ambiance,
+.engagement-local {
+  padding: 2rem 2rem 3rem;
+}
+
+.banniere {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  padding-top: 1rem;
+}
+
+.contenu-banniere {
+  max-width: 560px;
+}
+
+.contenu-banniere .eyebrow,
+.entete-section .eyebrow {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.8rem;
+}
+
+.contenu-banniere h2,
+.entete-section h2,
+.contenu-carte h3,
+.carte-equipe h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  margin: 0 0 1rem;
+  color: var(--color-secondary);
+}
+
+.contenu-banniere h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+}
+
+.contenu-banniere p {
+  color: var(--text-secondary);
+  margin-bottom: 1.75rem;
+}
+
+.actions-banniere {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95rem 1.8rem;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-weight: 600;
+}
+
+.bouton:hover {
+  transform: translateY(-2px);
+}
+
+.bouton-primaire {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.bouton-secondaire {
+  background: var(--color-accent);
+  color: var(--text-main);
+}
+
+.image-banniere {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.intro-carte,
+.carte,
+.carte-menu,
+.carte-valeur,
+.carte-equipe,
+.element-galerie,
+.formulaire-reservation {
+  background: var(--color-carte);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.intro-carte {
+  padding: 2rem;
+  margin: 0 2rem 2rem;
+}
+
+.intro-carte h2 {
+  margin-bottom: 1rem;
+}
+
+.intro-carte p {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.entete-section {
+  margin-bottom: 1rem;
+}
+
+.entete-section h2 {
+  font-size: 2rem;
+}
+
+.grille-cartes,
+.grille-menu,
+.grille-valeurs,
+.grille-equipe,
+.grille-galerie {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grille-cartes {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grille-menu {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grille-valeurs {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grille-equipe {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grille-galerie {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.carte,
+.carte-menu,
+.carte-valeur,
+.carte-equipe,
+.element-galerie {
+  overflow: hidden;
+}
+
+.carte img,
+.carte-menu img,
+.element-galerie img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.contenu-carte,
+.carte-menu .contenu-carte {
+  padding: 1.5rem;
+}
+
+.contenu-carte h3,
+.carte-menu h3 {
+  margin-bottom: 0.75rem;
+}
+
+.contenu-carte p,
+.carte-valeur p,
+.carte-equipe p,
+.section-introduction p,
+.section-ambiance p,
+.engagement-local p {
+  color: var(--text-secondary);
+}
+
+.price {
+  display: inline-block;
+  margin: 1rem 0;
+  font-weight: 700;
+  color: var(--color-secondary);
+}
+
+.carte-menu .bouton {
+  width: 100%;
+}
+
+.carte-valeur,
+.carte-equipe {
+  padding: 1.5rem;
+}
+
+.carte-equipe {
+  text-align: center;
+}
+
+.portrait {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  display: grid;
+  place-items: center;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.element-galerie {
+  overflow: hidden;
+}
+
+.element-galerie figcaption {
+  padding: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.section-introduction,
+.section-formulaire-reservation,
+.section-ambiance,
+.engagement-local {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.formulaire-reservation {
+  padding: 2rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.formulaire-reservation label {
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.formulaire-reservation input,
+.formulaire-reservation textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid rgba(124, 45, 18, 0.2);
+  border-radius: 16px;
+  background: #fff;
+  color: var(--text-main);
+}
+
+.formulaire-reservation textarea {
+  resize: vertical;
+}
+
+.ligne-formulaire {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.pied-de-page {
+  padding: 2rem;
+  background: var(--color-secondary);
+  color: #fff;
+}
+
+.grille-pied {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.pied-de-page h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.pied-de-page p,
+.pied-de-page span {
+  margin: 0.35rem 0;
+  color: #f7f0e6;
+}
+
+@media (max-width: 1024px) {
+  .banniere {
+    grid-template-columns: 1fr;
+  }
+
+  .grille-cartes,
+  .grille-menu,
+  .grille-valeurs,
+  .grille-equipe,
+  .grille-galerie {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .section-introduction,
+  .formulaire-reservation,
+  .intro-carte {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .en-tete-site {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-principale {
+    justify-content: center;
+  }
+
+  .actions-banniere {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .grille-cartes,
+  .grille-menu,
+  .grille-valeurs,
+  .grille-equipe,
+  .grille-galerie {
+    grid-template-columns: 1fr;
+  }
+
+  .ligne-formulaire {
+    grid-template-columns: 1fr;
+  }
+
+  .contenu-page,
+  .section-introduction,
+  .plats-populaires,
+  .section-formulaire-reservation,
+  .grille-valeurs,
+  .section-equipe,
+  .section-ambiance,
+  .engagement-local {
+    padding: 1.5rem 1.25rem 2rem;
+  }
+
+  .pied-de-page {
+    text-align: center;
+  }
+
+  .grille-pied {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .en-tete-site {
+    padding: 1rem;
+  }
+
+  .contenu-banniere h2,
+  .entete-section h2 {
+    font-size: 1.9rem;
+  }
+
+  .bouton {
+    width: 100%;
+  }
+
+  .intro-carte,
+  .formulaire-reservation,
+  .contenu-carte,
+  .carte-valeur,
+  .carte-equipe,
+  .element-galerie figcaption {
+    padding: 1.25rem;
+  }
+}
+

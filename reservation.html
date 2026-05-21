@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TERANGA FOOD | Réservation</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="en-tete-site">
+    <div class="marque">
+      <div class="logo-cercle">T</div>
+      <div>
+        <h1>TERANGA FOOD</h1>
+        <p>Réservation</p>
+      </div>
+    </div>
+    <nav class="nav-principale">
+      <a href="index.html">Accueil</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">À propos</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="reservation.html" class="actif">Réservation</a>
+    </nav>
+  </header>
+
+  <main class="contenu-page">
+    <section class="section-introduction">
+      <div class="entete-section">
+        <p class="eyebrow">Réservez votre table</p>
+        <h2>À bientôt chez TERANGA FOOD</h2>
+      </div>
+      <p>Remplissez le formulaire ci-dessous pour bloquer votre table. Nous vous accueillerons avec plaisir dans une ambiance chaleureuse.</p>
+    </section>
+
+    <section class="section-formulaire-reservation">
+      <form class="formulaire-reservation">
+        <label for="fullname">Nom complet</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Votre nom complet" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="contact@example.com" required>
+
+        <label for="phone">Téléphone</label>
+        <input type="tel" id="phone" name="phone" placeholder="+221 77 000 00 00" required>
+
+        <div class="ligne-formulaire">
+          <div>
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div>
+            <label for="time">Heure</label>
+            <input type="time" id="time" name="time" required>
+          </div>
+        </div>
+
+        <label for="people">Nombre de personnes</label>
+        <input type="number" id="people" name="people" min="1" max="20" value="2" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Besoin d'une table près de la fenêtre ?" required></textarea>
+
+        <button type="submit" class="bouton bouton-primaire">Réserver</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied-de-page">
+    <div class="grille-pied">
+      <div>
+        <h3>TERANGA FOOD</h3>
+        <p>Dakar, Sénégal</p>
+        <p>Tél : +221 77 000 00 00</p>
+        <p>Email : contact@terangafood.sn</p>
+      </div>
+      <div>
+        <h3>Horaires</h3>
+        <p>Tous les jours 12h - 22h</p>
+        <p>Copyright © 2026 TERANGA FOOD</p>
+      </div>
+      <div>
+        <h3>Réseaux</h3>
+        <p><span>📘</span> Facebook</p>
+        <p><span>📸</span> Instagram</p>
+        <p><span>🐦</span> Twitter</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
